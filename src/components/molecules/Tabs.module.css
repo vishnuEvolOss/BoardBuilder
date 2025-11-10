@@ -1,0 +1,5 @@
+.tabs { display: grid; gap: 12px; }
+.list { display: flex; gap: 8px; }
+.tab, .active { padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border); background: color-mix(in oklab, var(--brand), transparent 85%); color: var(--text); }
+.active { background: var(--brand); color: white; }
+.panel { border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; background: var(--panel); }

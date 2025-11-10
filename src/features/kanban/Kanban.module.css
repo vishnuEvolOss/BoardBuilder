@@ -1,0 +1,32 @@
+.board { display: grid; gap: 12px; }
+.header { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.toolbar { display: grid; gap: 8px; align-items: center; }
+.headerRight { display: flex; gap: 8px; align-items: center; }
+.search { width: 320px; max-width: 60vw; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+.tagsRow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.tag { padding: 4px 8px; border-radius: 999px; border: 1px solid var(--border); background: color-mix(in oklab, var(--brand), transparent 85%); cursor: pointer; font-size: 12px; }
+.tagActive { background: var(--brand); color: white; }
+.clear { padding: 4px 8px; border-radius: 8px; border: 1px solid var(--border); background: transparent; cursor: pointer; font-size: 12px; }
+.muted { color: var(--muted); font-size: 12px; }
+.columns { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 1fr); gap: 12px; overflow-x: auto; padding-bottom: 8px; }
+.column { display: grid; grid-template-rows: auto 1fr auto; gap: 8px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); min-height: 320px; }
+.colHeader { display: flex; align-items: center; gap: 8px; padding: 8px; border-bottom: 1px solid var(--border); }
+.colDot { width: 10px; height: 10px; border-radius: 999px; }
+.colTitle { margin: 0; font-size: 14px; cursor: text; }
+.cards { display: grid; gap: 8px; padding: 8px; }
+.footer { padding: 8px; border-top: 1px solid var(--border); }
+.cardWrap { position: relative; display: grid; gap: 4px; }
+.dropZone { height: 10px; border: 1px dashed transparent; transition: border-color .15s ease; }
+.dropZone:hover, .dropZone:focus { border-color: color-mix(in oklab, var(--brand), transparent 40%); }
+.card { border: 1px solid var(--border); border-left: 4px solid var(--brand); background: var(--panel); border-radius: 10px; box-shadow: var(--shadow); }
+.cardHeader { display: flex; align-items: center; gap: 8px; padding: 8px; }
+.cardTitle { margin: 0; font-size: 14px; flex: 1; cursor: text; }
+.inlineForm { flex: 1; }
+.titleInput { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+.cardDesc { padding: 0 8px 8px; }
+.descInput { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); color: var(--text); resize: vertical; }
+.color { inline-size: 28px; block-size: 28px; border: none; background: transparent; cursor: pointer; }
+.icon { width: 28px; height: 28px; border: 1px solid var(--border); border-radius: 8px; background: color-mix(in oklab, var(--brand), transparent 85%); cursor: pointer; }
+.cardTags { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; padding: 0 8px 8px; }
+.tagChip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; background: color-mix(in oklab, var(--brand), transparent 85%); border: 1px solid var(--border); font-size: 12px; cursor: pointer; }
+.tagInput { padding: 6px 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); color: var(--text); width: 100px; }

@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Production build
+/dist/
+
+# Vite / Cache
+.vite/
+.cache/
+*.cache
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing / Coverage
+coverage/
+*.lcov
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Misc
+.eslintcache
+*.local
+vite.svg

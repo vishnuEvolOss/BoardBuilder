@@ -1,0 +1,8 @@
+.button { border: 1px solid var(--border); background: var(--brand); color: white; padding: 8px 14px; border-radius: 10px; box-shadow: var(--shadow); transition: transform .06s ease, box-shadow .2s ease, background .2s;
+  font-weight: 600; letter-spacing: .2px; }
+.button:hover { transform: translateY(-1px); }
+.button:active { transform: translateY(0); }
+.primary { background: var(--brand); }
+.secondary { background: color-mix(in oklab, var(--brand), transparent 80%); color: var(--text); }
+.ghost { background: transparent; border-color: color-mix(in oklab, var(--brand), transparent 70%); color: var(--text); box-shadow: none; }
+.md { font-size: 14px; }

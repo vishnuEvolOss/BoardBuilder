@@ -1,0 +1,7 @@
+.app { min-height: 100%; display: grid; grid-template-rows: auto 1fr; }
+.header { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: var(--space-6); padding: var(--space-3) var(--space-6); background: color-mix(in oklab, var(--panel), transparent 20%); backdrop-filter: saturate(1.2) blur(10px); border-bottom: 1px solid var(--border); }
+.brand { font-weight: 700; letter-spacing: 0.2px; }
+.nav { display: flex; gap: var(--space-4); }
+.nav a { padding: 8px 12px; border-radius: 8px; color: var(--muted); }
+.active { color: var(--text); background: color-mix(in oklab, var(--brand), transparent 85%); }
+.main { padding: var(--space-8); }

@@ -1,0 +1,11 @@
+.wrap { display: grid; gap: 12px; }
+.toolbar { display: flex; gap: 8px; align-items: center; }
+.exportRow { display: flex; gap: 8px; align-items: center; margin-left: auto; }
+.importBtn { padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border); background: color-mix(in oklab, var(--brand), transparent 85%); cursor: pointer; }
+.canvas { position: relative; border: 1px dashed var(--border); border-radius: var(--radius); padding: 8px; min-height: 420px; background: color-mix(in oklab, var(--brand), transparent 92%); }
+.row { grid-column: 1 / -1; border-top: 1px dashed color-mix(in oklab, var(--brand), transparent 75%); }
+.card { position: absolute; background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); user-select: none; touch-action: none; }
+.selected { outline: 2px solid var(--brand); outline-offset: -2px; }
+.cardHeader { padding: 8px 10px; border-bottom: 1px solid var(--border); font-weight: 600; cursor: grab; }
+.cardBody { padding: 10px; color: var(--muted); font-size: 12px; }
+.handle { position: absolute; right: 6px; bottom: 6px; width: 16px; height: 16px; border-right: 2px solid color-mix(in oklab, var(--brand), transparent 50%); border-bottom: 2px solid color-mix(in oklab, var(--brand), transparent 50%); cursor: nwse-resize; }

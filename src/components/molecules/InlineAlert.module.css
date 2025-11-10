@@ -1,0 +1,5 @@
+.alert { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); box-shadow: var(--shadow); }
+.info { border-left: 4px solid #60a5fa; }
+.success { border-left: 4px solid #16a34a; }
+.warning { border-left: 4px solid #eab308; }
+.error { border-left: 4px solid #ef4444; }

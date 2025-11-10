@@ -1,0 +1,2 @@
+.backdrop { position: fixed; inset: 0; background: rgba(12,14,20,0.6); display: grid; place-items: center; z-index: 50; }
+.modal { width: min(560px, 92vw); background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; }
